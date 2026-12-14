@@ -1,5 +1,4 @@
 # CodeAlpha_SecureCodeAnalyzer
-# CodeAlpha_SecureCodeAnalyzer
 
 A Python-based security auditing dashboard that analyzes Python source code using Bandit and provides security recommendations.
 
@@ -23,3 +22,16 @@ pip install -r requirements.txt
 ## Run the Application
 
 python -m streamlit run app.py
+## Testing
+
+The project includes:
+- sample_test.py – tests vulnerability detection.
+- clean_test.py – tests code without reported issues.
+
+## Project Purpose
+
+SecureCode Analyzer helps users identify potential security weaknesses in Python code and understand recommended improvements.
+
+## Disclaimer
+
+This tool provides automated static analysis and does not replace a complete professional security review.
