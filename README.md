@@ -17,16 +17,21 @@ A Python-based security auditing dashboard that analyzes Python source code usin
 
 ## Installation
 
+```bash
 pip install -r requirements.txt
+```
 
 ## Run the Application
 
+```bash
 python -m streamlit run app.py
+```
+
 ## Testing
 
 The project includes:
-- sample_test.py – tests vulnerability detection.
-- clean_test.py – tests code without reported issues.
+- `sample_test.py` – tests vulnerability detection.
+- `clean_test.py` – tests code without reported issues.
 
 ## Project Purpose
 
